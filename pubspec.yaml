@@ -1,0 +1,45 @@
+name: book_catalog_app
+description: A complete Flutter book catalog application.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Persistent Storage (Required for Theme Switching)
+  shared_preferences: ^2.5.4
+
+  # Icons & UI
+  font_awesome_flutter: ^10.6.0
+
+  # Navigation & URL Handling
+  go_router: ^13.2.5
+  url_launcher: ^6.2.2
+
+  # Firebase
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.17.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+# Critical for Web stability as seen in your terminal output
+dependency_overrides:
+  firebase_auth_web: 5.12.0
+  firebase_core_web: 2.17.5
+  js: 0.7.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

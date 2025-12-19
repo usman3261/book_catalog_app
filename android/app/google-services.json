@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "725842893075",
+    "project_id": "bookkeep-c65c0",
+    "storage_bucket": "bookkeep-c65c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725842893075:android:0a1dab5928d0f0a23be2e6",
+        "android_client_info": {
+          "package_name": "com.example.app_project_december"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDulEk45yCP0kgtpnVf9K1elhCoYMsmhVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725842893075:android:2fa840dad33b3d793be2e6",
+        "android_client_info": {
+          "package_name": "com.example.flutter_project_flutterbook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDulEk45yCP0kgtpnVf9K1elhCoYMsmhVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725842893075:android:fa739db30c6460903be2e6",
+        "android_client_info": {
+          "package_name": "com.example.flutter_project_semester"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDulEk45yCP0kgtpnVf9K1elhCoYMsmhVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725842893075:android:eef8c694480dc22d3be2e6",
+        "android_client_info": {
+          "package_name": "com.example.project_bookkeep"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDulEk45yCP0kgtpnVf9K1elhCoYMsmhVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:725842893075:android:a8dfd479fb486d673be2e6",
+        "android_client_info": {
+          "package_name": "com.medox.ebookstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDulEk45yCP0kgtpnVf9K1elhCoYMsmhVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
