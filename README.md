@@ -1,16 +1,28 @@
-# app_project_december
+📚 Book Explorer (with PDF Drive Integration)
+A modern, feature-rich Flutter application designed for book enthusiasts. This app allows users to catalog books, search through a local database, toggle between Light/Dark modes, and find direct download links on PDF Drive and Wikipedia.
 
-A new Flutter project.
+🚀 Features
+Dynamic Search: Real-time filtering of books by title or author using Riverpod.
 
-## Getting Started
+PDF Drive Integration: Direct "one-tap" access to specific book pages on PDF Drive for downloads.
 
-This project is a starting point for a Flutter application.
+Theme Management: Persistent Light and Dark mode switching using shared_preferences.
 
-A few resources to get you started if this is your first Flutter project:
+Firebase Authentication: Secure user sign-in and sign-out functionality.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Monetization Ready: Integrated with Google Mobile Ads (AdMob) for banner and interstitial ads.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Modern UI: Built with Material 3 design principles and responsive layouts.
+
+🛠️ Tech Stack
+Framework: Flutter (Channel stable)
+
+State Management: Riverpod
+
+Database/Auth: Firebase (Firestore & Auth)
+
+Ads: Google Mobile Ads SDK
+
+Navigation: GoRouter
+
+Local Storage: Shared Preferences
